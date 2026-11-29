@@ -1,0 +1,205 @@
+* {
+    /*Define a largura e altura de um elemento*/
+    box-sizing: border-box;
+}
+
+body {
+    /*Cor do fundo do elemento*/
+    background-color: lightblue;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    /*Cor do texto*/
+    color: blue;
+    /*Alinhamento do Texto*/
+    text-align: center;
+}
+
+p {
+    color: rgb(43, 41, 41);
+    text-align: center;
+}
+
+input {
+    /*Largura do elemento*/
+    width: 250px;
+    /*Espaçamento interno do elemento*/
+    padding: 10px;
+    /*Arredondamento nos cantos do elemento*/
+    border-radius: 8px;
+    /*Define a espessura das bordas do elemento*/
+    border: 1px solid gray;
+}
+
+button {
+    background-color: blue;
+    color: whitesmoke;
+    padding: 10px;
+    border-radius: 8px;
+    /*Altera o cursor do mouse*/
+    cursor: pointer;
+    /*Mudança suave de cor*/
+    transition: background-color 0.3s;
+    /*Adiciona sombra ao elemento*/
+    box-shadow: 0 4px 8px gray;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+form {
+    /*Ativa o modelo FlexBox*/
+    display: flex;
+    /*Define a direção dos elementos*/
+    flex-direction: column;
+    /*Alinha os elementos nos eixos*/
+    align-items: center;
+    /*Distribuição de espaçamento livre*/
+    justify-content: center;
+    /*Espaçamentos interno dos elemento*/
+    gap: 15px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px gray;
+    width: 100%;
+    /*Estabelece a largura maxima*/
+    max-width: 350px;
+    /*Espaçamento externo do elemento*/
+    margin: 0 auto;
+}
+
+/* Área dos resultados */
+.resultados {
+    width: 100%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Cartão de cada unidade */
+.card-unidade {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px gray;
+    border-left: 5px solid blue;
+}
+
+/* Destaque para a unidade mais próxima */
+.card-unidade.mais-proxima {
+    border-left: 5px solid green;
+}
+
+/* Nome da unidade */
+.card-unidade h2 {
+    color: #173b75;
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+/* Informações da unidade */
+.card-unidade p {
+    text-align: left;
+    margin: 8px 0;
+}
+
+/* Identificação da unidade mais próxima */
+.destaque {
+    display: inline-block;
+    background-color: #d9f5df;
+    color: #17652b;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Área do mapa */
+#mapa {
+    width: 100%;
+    max-width: 1000px;
+    height: 450px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px gray;
+    z-index: 1;
+}
+
+/* Aviso sobre a origem dos dados */
+.aviso-dados {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #fff8e1;
+    border-left: 5px solid #e0a800;
+    border-radius: 8px;
+}
+
+.aviso-dados p {
+    text-align: left;
+    line-height: 1.6;
+    margin: 0;
+    color: #594719;
+}
+
+/* Identificação da classificação da unidade */
+.classificacao {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.classificacao-publica {
+    background-color: #d8f3dc;
+    color: #1b6b35;
+}
+
+.classificacao-nao-confirmada {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    #mapa {
+        height: 350px;
+    }
+
+    .card-unidade h2 {
+        font-size: 18px;
+    }
+
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Conecta o CSS ao HTML-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    <!--Conecta o JavaScript ao HTML-->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+    <script src="script.js" defer></script>
+    <title>SUS PARA VOCÊ</title>
+</head>
+
+<body>
+    <h1>SUS PARA VOCÊ</h1>
+    <p>Busque as unidades do SUS mais próximas de você!</p>
+
+    <!--Formulário do site-->
+    <form class="card" id="formulario" autocomplete="off">
+
+        <!--Agrupamento de elementos-->
+        <div>
+
+            <!--Identifica um campo no formulário-->
+            <label for="cep">CEP</label>
+            <input type="text" placeholder="00000-000" name="cep" id="cep">
+        </div>
+        <div>
+            <label for="numero">Número</label>
+            <input type="text" placeholder="Nº 123" name="numero" id="numero">
+        </div>
+        <button type="submit">Buscar</button>
+    </form>
+
+    <!--Identificador de elemento-->
+    <p id="mensagem"></p>
+
+    <div class="aviso-dados">
+        <p>
+            <strong>Importante:</strong>
+            Os estabelecimentos apresentados são identificados
+            por dados do OpenStreetMap. Nem todos necessariamente
+            atendem pelo SUS. Confirme o atendimento diretamente
+            com a unidade.
+        </p>
+    </div>
+
+    <div id="mapa"></div>
+
+    <!-- Área onde serão exibidas as unidades encontradas -->
+    <div id="resultados" class="resultados"></div>
+
+</body>
+
+</html>
